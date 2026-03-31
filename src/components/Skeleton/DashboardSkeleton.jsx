@@ -1,30 +1,21 @@
 function DashboardSkeleton() {
   return (
-    <div className="animate-pulse">
-      {/* Title Skeleton */}
-      <div className="h-8 w-64 bg-gray-300 rounded mb-6"></div>
+    <div className="animate-pulse space-y-8">
+      <div className="h-10 w-64 bg-white/5 rounded-2xl mb-12"></div>
 
-      {/* Cards Skeleton */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-        
-        {/* Card 1 */}
-        <div className="bg-white p-6 rounded-lg shadow">
-          <div className="h-5 w-24 bg-gray-300 rounded mb-4"></div>
-          <div className="h-4 w-32 bg-gray-200 rounded"></div>
-        </div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        {[1, 2, 3, 4].map((i) => (
+          <div key={i} className="bg-white/5 p-8 rounded-2xl border border-white/5 h-40">
+            <div className="h-10 w-10 bg-white/10 rounded-xl mb-6"></div>
+            <div className="h-4 w-24 bg-white/10 rounded-full mb-3"></div>
+            <div className="h-6 w-32 bg-white/10 rounded-full"></div>
+          </div>
+        ))}
+      </div>
 
-        {/* Card 2 */}
-        <div className="bg-white p-6 rounded-lg shadow">
-          <div className="h-5 w-32 bg-gray-300 rounded mb-4"></div>
-          <div className="h-4 w-40 bg-gray-200 rounded"></div>
-        </div>
-
-        {/* Card 3 */}
-        <div className="bg-white p-6 rounded-lg shadow">
-          <div className="h-5 w-28 bg-gray-300 rounded mb-4"></div>
-          <div className="h-8 w-16 bg-gray-200 rounded"></div>
-        </div>
-
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+         <div className="lg:col-span-2 bg-white/5 rounded-3xl h-[300px] border border-white/5"></div>
+         <div className="bg-white/5 rounded-3xl h-[300px] border border-white/5"></div>
       </div>
     </div>
   );

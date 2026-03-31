@@ -9,11 +9,17 @@ function Dashboard() {
 
 
   return (
-    <div className="min-h-screen bg-gray-100">
+    <div className="min-h-screen">
+      {/* Background Mesh for Dashboard context too */}
+      <div className="mesh-gradient pointer-events-none opacity-40">
+        <div className="mesh-gradient-blob bg-blue-600/10 -top-20 -left-20" />
+        <div className="mesh-gradient-blob bg-violet-600/10 -bottom-20 -right-20" />
+      </div>
+
       <Sidebar />
 
-      {/* Main Content */}
-      <div className="pt-20 sm:ml-64 px-4 sm:px-6 pb-10">
+      {/* Main Content - No margin on mobile (bottom nav), margin on desktop (sidebar) */}
+      <div className="lg:ml-72 p-4 sm:p-8 lg:p-12 min-h-screen relative z-10 transition-all duration-500 pb-28 lg:pb-12">
         <Routes>
           <Route path="/" element={<Overview />} />
           <Route path="detect" element={<DetectSeizure />} />

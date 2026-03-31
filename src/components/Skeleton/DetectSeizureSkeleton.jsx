@@ -1,37 +1,28 @@
 function DetectSeizureSkeleton() {
   return (
-    <div data-aos="fade-up" className="max-w-3xl w-full animate-pulse">
-
-      {/* Page Title */}
-      <div className="h-8 w-44 bg-gray-300 rounded mb-6 sm:mb-8"></div>
-
-      {/* Upload Card */}
-      <div className="bg-white p-6 sm:p-8 rounded-xl shadow-md">
-
-        {/* Card Title */}
-        <div className="h-5 w-40 bg-gray-300 rounded mb-4"></div>
-
-        {/* Upload Box */}
-        <div className="flex flex-col items-center justify-center border-2 border-dashed border-gray-300 rounded-lg p-6">
-          <div className="h-4 w-48 bg-gray-300 rounded mb-2"></div>
-          <div className="h-3 w-36 bg-gray-200 rounded"></div>
-        </div>
-
-        {/* File Name */}
-        <div className="h-3 w-40 bg-gray-200 rounded mt-3"></div>
-
-        {/* Button */}
-        <div className="mt-6">
-          <div className="h-10 w-full sm:w-40 bg-gray-300 rounded-lg"></div>
+    <div className="animate-pulse space-y-12 max-w-4xl selection:bg-blue-500/30">
+      <div className="flex items-center gap-4 border-b border-white/5 pb-8">
+        <div className="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center"></div>
+        <div>
+          <div className="h-10 w-64 bg-white/5 rounded-2xl mb-3"></div>
+          <div className="h-4 w-48 bg-white/5 rounded-full"></div>
         </div>
       </div>
 
-      {/* Result Card Placeholder */}
-      <div className="mt-8 bg-white p-6 rounded-xl shadow-md">
-        <div className="h-4 w-32 bg-gray-300 rounded mb-2"></div>
-        <div className="h-3 w-48 bg-gray-200 rounded"></div>
-      </div>
+      <div className="grid lg:grid-cols-5 gap-10">
+        <div className="lg:col-span-3 space-y-8">
+          <div className="h-64 bg-white/5 rounded-3xl border border-white/5 w-full"></div>
+          <div className="flex gap-4">
+             <div className="h-16 flex-1 bg-white/5 rounded-2xl"></div>
+             <div className="h-16 w-32 bg-white/5 rounded-2xl"></div>
+          </div>
+        </div>
 
+        <div className="lg:col-span-2 space-y-6">
+           <div className="bg-white/5 h-40 rounded-3xl border border-white/5"></div>
+           <div className="bg-white/5 h-40 rounded-3xl border border-white/5"></div>
+        </div>
+      </div>
     </div>
   );
 }

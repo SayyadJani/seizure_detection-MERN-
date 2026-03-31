@@ -9,6 +9,19 @@ export async function fetchUserProfile(token) {
     return response.data;
 }
 
+export async function predictSeizureData(file, token) {
+  const formData = new FormData();
+  formData.append("eegFile", file);
+
+  const response = await axiosInstance.post("/api/user/predict", formData, {
+    headers: {
+      "Content-Type": "multipart/form-data",
+      token: `Bearer ${token}`,
+    },
+  });
+  return response.data;
+}
+
 
 // http://localhost:8080
 
