@@ -47,7 +47,7 @@ function DetectSeizure() {
       await saveHistory(response.seizure ? "Seizure Detected" : "Non-Seizure", response.confidence);
     } catch (err) {
       console.error("Detection error:", err);
-      setError(err.response?.data?.error || err.message || "Something went wrong during detection.");
+      setError(err.response?.data || err.message || "Something went wrong during detection.");
     } finally {
       setload(false);
     }
@@ -135,9 +135,21 @@ function DetectSeizure() {
           </div>
 
           {error && (
-            <div className="p-4 rounded-2xl bg-red-500/10 border border-red-500/20 flex items-center gap-3 animate-in fade-in slide-in-from-top-2">
-              <AlertCircle size={18} className="text-red-400 shrink-0" />
-              <p className="text-red-400 text-sm font-semibold">{error}</p>
+            <div className="p-6 rounded-2xl bg-red-500/10 border border-red-500/20 space-y-3 animate-in fade-in slide-in-from-top-2 shadow-lg shadow-red-500/5">
+              <div className="flex items-center gap-3">
+                <AlertCircle size={20} className="text-red-400 shrink-0" />
+                <p className="text-red-400 text-base font-bold uppercase tracking-tight">{typeof error === 'string' ? error : (error.error || "Execution Error")}</p>
+              </div>
+              {error.details && (
+                <div className="pl-8 pt-2 border-t border-red-500/10">
+                   <p className="text-red-300 text-xs font-medium leading-relaxed italic opacity-80">{error.details}</p>
+                   {error.raw && (
+                     <pre className="mt-4 p-3 bg-black/40 rounded-xl text-[10px] text-gray-400 font-mono overflow-x-auto max-h-32 border border-white/5 scrollbar-thin scrollbar-thumb-white/10">
+                        {error.raw}
+                     </pre>
+                   )}
+                </div>
+              )}
             </div>
           )}
         </div>
