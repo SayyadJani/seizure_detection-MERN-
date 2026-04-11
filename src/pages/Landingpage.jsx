@@ -13,12 +13,7 @@ function Landing() {
   return (
     <div className="relative min-h-screen pt-20 overflow-hidden selection:bg-blue-500/30">
       <SnowEffect />
-      {/* Background Mesh */}
-      <div className="mesh-gradient">
-        <div className="mesh-gradient-blob bg-blue-600/30 -top-20 -left-20" />
-        <div className="mesh-gradient-blob bg-indigo-600/20 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
-        <div className="mesh-gradient-blob bg-violet-600/30 -bottom-20 -right-20" />
-      </div>
+      {/* Background Mesh removed for simpler look */}
 
       {/* Hero Section */}
       <section className="relative z-10 max-w-7xl mx-auto px-6 pt-32 pb-20 grid lg:grid-cols-2 gap-16 items-center">
@@ -28,9 +23,9 @@ function Landing() {
             <span>Next-Gen Epilepsy Monitoring</span>
           </div>
 
-          <h1 className="text-5xl md:text-7xl font-['Outfit'] font-extrabold tracking-tight leading-[1.1] text-glow">
-            AI-Powered <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-indigo-400 to-violet-400">
+          <h1 className="text-5xl md:text-7xl font-['Outfit'] font-extrabold tracking-tight leading-[1.1] text-white">
+            Advanced <br />
+            <span className="text-blue-400">
               Seizure Detection
             </span>
           </h1>
@@ -59,11 +54,10 @@ function Landing() {
         </div>
 
         <div data-aos="fade-left" className="relative group ml-auto flex justify-end">
-          <div className="absolute -inset-4 bg-blue-600/20 rounded-[3rem] blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-1000"></div>
           <img
             src={heroImg}
-            alt="Medical AI Innovation"
-            className="relative w-full max-w-[500px] rounded-[2.5rem] border border-white/10 shadow-2xl transition duration-700 group-hover:scale-[1.03] rotate-1 float-anim"
+            alt="Medical Innovation"
+            className="relative w-full max-w-[500px] rounded-[2.5rem] border border-white/10 shadow-lg"
           />
         </div>
       </section>
@@ -90,7 +84,7 @@ function Landing() {
         <div className="max-w-7xl mx-auto">
           <div data-aos="fade-up" className="text-center mb-20 space-y-4">
             <h2 className="text-4xl md:text-5xl font-['Outfit'] font-bold">Cutting-Edge Features</h2>
-            <div className="w-20 h-1 bg-gradient-to-r from-blue-600 to-indigo-600 mx-auto rounded-full"></div>
+            <div className="w-20 h-1 bg-blue-600 mx-auto rounded-full"></div>
             <p className="text-gray-400 max-w-2xl mx-auto">
               Our system combines the latest breakthroughs in clinical neurophysiology with deep learning architecture.
             </p>
@@ -132,14 +126,14 @@ function Landing() {
       </section>
 
       {/* CTA Section */}
-      <section className="relative z-10 py-32 px-6 bg-[radial-gradient(circle_at_center,rgba(var(--primary),0.05),transparent_70%)]">
-        <div data-aos="zoom-in" className="max-w-5xl mx-auto glass-card border-beam p-16 text-center space-y-8 overflow-hidden relative">
-          <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-blue-500 to-transparent"></div>
+      <section className="relative z-10 py-32 px-6">
+        <div data-aos="zoom-in" className="max-w-5xl mx-auto glass-card p-16 text-center space-y-8 overflow-hidden relative">
+          <div className="absolute top-0 left-0 w-full h-1 bg-blue-500"></div>
           <h2 className="text-4xl md:text-6xl font-['Outfit'] font-bold tracking-tight">
             Ready to enhance medical diagnostic speed?
           </h2>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto">
-            Join the clinical community using SeizureAI for advanced monitoring support. 
+            Join the clinical community using our system for advanced monitoring support. 
             Free for academic and research institutions.
           </p>
           <div className="flex flex-wrap justify-center gap-6 pt-4">
@@ -163,9 +157,9 @@ function Landing() {
       <footer className="relative z-10 py-12 text-center text-gray-500 border-t border-white/5">
         <div className="max-w-7xl mx-auto px-6">
           <div className="mb-6 font-['Outfit'] font-bold text-white text-2xl tracking-tighter">
-            SEIZURE<span className="text-blue-500">AI</span>
+            SEIZURE<span className="text-blue-500">DETECTION</span>
           </div>
-          <p className="text-sm">© 2024 SeizureAI Clinical Systems. All rights reserved.</p>
+          <p className="text-sm">© 2024 Seizure Clinical Systems. All rights reserved.</p>
         </div>
       </footer>
 
